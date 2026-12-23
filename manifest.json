@@ -1,17 +1,22 @@
 {
-  "name": "Kho Giây Sạc",
+  "name": "Kho Giấy Sắc",
   "short_name": "KhoGiaySac",
+  "description": "Kho Game Mod IPA & Phụ Kiện Sạc Nhanh",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#0d0e15",
+  "theme_color": "#0d0e15",
   "orientation": "any",
   "icons": [
     {
-      "src": "https://i.postimg.cc/MGCWbGSJ/images-(3).jpg",
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
       "sizes": "512x512",
-      "type": "image/jpeg"
-      
+      "type": "image/png"
     }
   ]
 }
