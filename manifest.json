@@ -9,14 +9,14 @@
   "orientation": "any",
   "icons": [
     {
-      "src": "tải xuống.png",
+      "src": "tải xuống.png"
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/jpeg"
     },
     {
-      "src": "tải xuống.png",
+      "src": "tải xuống.png"
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/jpeg"
     }
   ]
 }
