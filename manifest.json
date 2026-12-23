@@ -1,0 +1,17 @@
+{
+  "name": "Kho Giây Sạc",
+  "short_name": "KhoGiaySac",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "https://i.postimg.cc/MGCWbGSJ/images-(3).jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+      
+    }
+  ]
+}
